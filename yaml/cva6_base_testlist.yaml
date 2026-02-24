@@ -1,0 +1,51 @@
+# # Copyright 2022 Thales DIS SAS
+# #
+# # CVA6-specific testlist.  Written in the same format as riscv-dv testlists.
+# #
+# # Licensed under the Solderpad Hardware Licence, Version 2.0 (the "License");
+# # you may not use this file except in compliance with the License.
+# # SPDX-License-Identifier: Apache-2.0 WITH SHL-2.0
+# # You may obtain a copy of the License at https://solderpad.org/licenses/
+# #
+# # Original Author: Ayoub JALALI (ayoub.jalali@external.thalesgroup.com)
+
+# # ================================================================================
+# #                  Regression test list format
+# # --------------------------------------------------------------------------------
+# # test            : Assembly test name
+# # description     : Description of this test
+# # gen_opts        : Instruction generator options
+# # iterations      : Number of iterations of this test
+# # no_iss          : Enable/disable ISS simulator (Optional)
+# # gen_test        : Test name used by the instruction generator
+# # asm_tests       : Path to directed, hand-coded assembly test file or directory
+# # c_tests         : Path to directed, hand-coded C test file or directory
+# # rtl_test        : RTL simulation test name
+# # cmp_opts        : Compile options passed to the instruction generator
+# # sim_opts        : Simulation options passed to the instruction generator
+# # no_post_compare : Enable/disable comparison of trace log and ISS log (Optional)
+# # compare_opts    : Options for the RTL & ISS trace comparison
+# # gcc_opts        : gcc compile options
+# # --------------------------------------------------------------------------------
+
+# revise gen_opts and iterations
+- test: riscv_cva6_test
+  description: Linear instruction sequence without jumps or branches
+  gen_opts: >
+    +instr_cnt=2500
+    +num_of_sub_program=7
+    +boot_mode=m
+    +no_fence=0
+    +no_branch_jump=0
+    +no_load_store=0
+    +no_csr_instr=0
+    +enable_interrupt=1
+    +enable_timer_irq=1
+    +bare_program_mode=1
+    +disable_compressed_instr=1
+    +enable_floating_point=0
+    +suppress_pmp_setup=1
+  iterations: 1
+  gen_test: cva6_instr_base_test_c
+  rtl_test: core_base_test
+

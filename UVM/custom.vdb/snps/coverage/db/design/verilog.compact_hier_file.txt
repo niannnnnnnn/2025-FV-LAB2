@@ -1,0 +1,18 @@
+\$unit::/home/songfung/workspace/homework/FV/2025_FALL_FV_LAB2/cva6_mini/core/alu.sv::/home/songfung/workspace/homework/FV/2025_FALL_FV_LAB2/cva6_mini/core/ariane_regfile_ff.sv...@2019401389 02
+uvm_custom_install_verdi_recording00
+uvmt_cva6_tb00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva62750
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.i_instr_realign00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.i_instr_queue.i_unread_branch_mask00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.ras_gen.i_ras00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.btb_gen.i_btb00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.bht_gen.i_bht.i_unread00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_frontend.gen_instr_scan[1].i_instr_scan00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.issue_stage_i.i_scoreboard.gen_sel_clobbers[0].i_sel_gpr_clobbers00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.issue_stage_i.i_scoreboard.gen_sel_clobbers[22].i_sel_gpr_clobbers00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.issue_stage_i.i_issue_read_operands.float_regfile_gen.gen_asic_fp_regfile.i_ariane_fp_regfile00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.ex_stage_i.lsu_i.i_pipe_reg_store00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.csr_regfile_i00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.i_cache_subsystem00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.tracer_if00
+uvmt_cva6_tb.cva6_dut_wrap.cva6_tb_wrapper_i.i_cva6.instr_tracer_i00
